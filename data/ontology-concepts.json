@@ -1,0 +1,1262 @@
+[
+  {
+    "path": "Concepts",
+    "concept_en": "Allah",
+    "concept_ar": "الله"
+  },
+  {
+    "path": "Concepts",
+    "concept_en": "Allah's Throne",
+    "concept_ar": "العرش"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Ark of the Covenant",
+    "concept_ar": "تابوت العهد"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Boat",
+    "concept_ar": "سفينة"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Coin",
+    "concept_ar": "دَراهِم"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Ink",
+    "concept_ar": "حبر"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Key",
+    "concept_ar": "مفتاح"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Ladder",
+    "concept_ar": "سلم"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Lamp",
+    "concept_ar": "لمبة"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Noah's Ark",
+    "concept_ar": "سفينة نوح"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Pen",
+    "concept_ar": "قلم"
+  },
+  {
+    "path": "Concepts/Artifact",
+    "concept_en": "Ship",
+    "concept_ar": "سفينة"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship",
+    "concept_en": "Church",
+    "concept_ar": "كنيسة"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship",
+    "concept_en": "Monastery",
+    "concept_ar": "صوامع"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship",
+    "concept_en": "Synagogue",
+    "concept_ar": "صلوات"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship/Mosque",
+    "concept_en": "Mosque",
+    "concept_ar": "مسجد"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship/Mosque",
+    "concept_en": "Kaaba",
+    "concept_ar": "الكعبة"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship/Mosque",
+    "concept_en": "Masjid al-Aqsa",
+    "concept_ar": "المسجد الأقصى"
+  },
+  {
+    "path": "Concepts/Artifact/Place of Worship/Mosque",
+    "concept_en": "Masjid al-Haram",
+    "concept_ar": "المسجد الحرام"
+  },
+  {
+    "path": "Concepts/Artifact/Weaponary",
+    "concept_en": "Arrow",
+    "concept_ar": "سهم"
+  },
+  {
+    "path": "Concepts/Artifact/Weaponary",
+    "concept_en": "Coat of Mail",
+    "concept_ar": "سابغات"
+  },
+  {
+    "path": "Concepts/Artifact/Weaponary",
+    "concept_en": "Knife",
+    "concept_ar": "سكينة"
+  },
+  {
+    "path": "Concepts/Astronomical Body",
+    "concept_en": "Constellation",
+    "concept_ar": "البروج"
+  },
+  {
+    "path": "Concepts/Astronomical Body",
+    "concept_en": "Earth",
+    "concept_ar": "أرض"
+  },
+  {
+    "path": "Concepts/Astronomical Body",
+    "concept_en": "Moon",
+    "concept_ar": "القمر"
+  },
+  {
+    "path": "Concepts/Astronomical Body",
+    "concept_en": "Sirius",
+    "concept_ar": "الشِّعرى"
+  },
+  {
+    "path": "Concepts/Astronomical Body",
+    "concept_en": "Star",
+    "concept_ar": "نجم"
+  },
+  {
+    "path": "Concepts/Astronomical Body",
+    "concept_en": "Sun",
+    "concept_ar": "الشمس"
+  },
+  {
+    "path": "Concepts/Event/Afterlife Event",
+    "concept_en": "Day of Resurrection",
+    "concept_ar": "يوم القيامة"
+  },
+  {
+    "path": "Concepts/Event/Afterlife Event",
+    "concept_en": "Last Day",
+    "concept_ar": "اليوم الآخر"
+  },
+  {
+    "path": "Concepts/Event/Calendar Event",
+    "concept_en": "Friday",
+    "concept_ar": "الجمعة"
+  },
+  {
+    "path": "Concepts/Event/Calendar Event",
+    "concept_en": "Hajj",
+    "concept_ar": "حج"
+  },
+  {
+    "path": "Concepts/Event/Calendar Event",
+    "concept_en": "Night of Decree",
+    "concept_ar": "ليلة القدر"
+  },
+  {
+    "path": "Concepts/Event/Calendar Event",
+    "concept_en": "Ramadan",
+    "concept_ar": "رمضان"
+  },
+  {
+    "path": "Concepts/Event/Calendar Event",
+    "concept_en": "Sabbath",
+    "concept_ar": "السبت"
+  },
+  {
+    "path": "Concepts/Event/Calendar Event",
+    "concept_en": "Umra",
+    "concept_ar": "عمرة"
+  },
+  {
+    "path": "Concepts/Event/Historic Event",
+    "concept_en": "Al-Jahiliyah",
+    "concept_ar": "الجاهلية"
+  },
+  {
+    "path": "Concepts/Event/Physical Event",
+    "concept_en": "Dawn",
+    "concept_ar": "فجر"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Al-Uzza",
+    "concept_ar": "العزى"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Allat",
+    "concept_ar": "اللات"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Baal",
+    "concept_ar": "بعل"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Manat",
+    "concept_ar": "مناة"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Nasr",
+    "concept_ar": "نسر"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Suwa",
+    "concept_ar": "سواع"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Wadd",
+    "concept_ar": "واد"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Yaghuth",
+    "concept_ar": "يغوث"
+  },
+  {
+    "path": "Concepts/False Deity",
+    "concept_en": "Yauq",
+    "concept_ar": "يعوق"
+  },
+  {
+    "path": "Concepts/False Deity/Idol",
+    "concept_en": "Idol",
+    "concept_ar": "الأصنام"
+  },
+  {
+    "path": "Concepts/False Deity/Idol",
+    "concept_en": "Golden Calf",
+    "concept_ar": "عجل الذهب"
+  },
+  {
+    "path": "Concepts/Holy Book",
+    "concept_en": "Injeel",
+    "concept_ar": "الإنجيل"
+  },
+  {
+    "path": "Concepts/Holy Book",
+    "concept_en": "Quran",
+    "concept_ar": "القرآن"
+  },
+  {
+    "path": "Concepts/Holy Book",
+    "concept_en": "Torah",
+    "concept_ar": "التوراة"
+  },
+  {
+    "path": "Concepts/Holy Book",
+    "concept_en": "Zabur",
+    "concept_ar": "زبور"
+  },
+  {
+    "path": "Concepts/Language",
+    "concept_en": "Language",
+    "concept_ar": "لغة"
+  },
+  {
+    "path": "Concepts/Language",
+    "concept_en": "Arabic",
+    "concept_ar": "العربية"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object",
+    "concept_en": "Alaq",
+    "concept_ar": "علق"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object",
+    "concept_en": "Embryo",
+    "concept_ar": "أجنة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism",
+    "concept_en": "Fish",
+    "concept_ar": "حوت"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Bird",
+    "concept_en": "Bird",
+    "concept_ar": "طائر"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Bird",
+    "concept_en": "Crow",
+    "concept_ar": "غراب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Bird",
+    "concept_en": "Hoopoe",
+    "concept_ar": "هدهد"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Bird",
+    "concept_en": "Quail",
+    "concept_ar": "سلوى"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Ape",
+    "concept_ar": "قرد"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Camel",
+    "concept_ar": "جمل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Cow",
+    "concept_ar": "بقرة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Dog",
+    "concept_ar": "كلب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Frog",
+    "concept_ar": "ضفدع"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Goat",
+    "concept_ar": "ماعز"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Horse",
+    "concept_ar": "حصان"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Lion",
+    "concept_ar": "أسد"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Mule",
+    "concept_ar": "بغل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Pig",
+    "concept_ar": "خنزير"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Sheep",
+    "concept_ar": "غنم"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Snake",
+    "concept_ar": "حية"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Animal",
+    "concept_en": "Wolf",
+    "concept_ar": "ذئب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Ant",
+    "concept_ar": "نمل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Bee",
+    "concept_ar": "نحلة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Fly",
+    "concept_ar": "ذباب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Locust",
+    "concept_ar": "جرادة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Louse",
+    "concept_ar": "القمل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Mosquito",
+    "concept_ar": "بعوضة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Insect",
+    "concept_en": "Spider",
+    "concept_ar": "عنكبوت"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Cucumber",
+    "concept_ar": "قثاء"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Date Palm",
+    "concept_ar": "نخلة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Fig",
+    "concept_ar": "تين"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Garlic",
+    "concept_ar": "ثوم"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Ginger",
+    "concept_ar": "زنجبيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Grape",
+    "concept_ar": "عنب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Herb",
+    "concept_ar": "بقل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Leaf",
+    "concept_ar": "ورقة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Lentil",
+    "concept_ar": "عدس"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Olive",
+    "concept_ar": "زيتون"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Onion",
+    "concept_ar": "بصل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Pomegranate",
+    "concept_ar": "رمان"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Biological Organism/Plant",
+    "concept_en": "Tree",
+    "concept_ar": "شجرة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part/Bone",
+    "concept_en": "Bone",
+    "concept_ar": "عظم"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part/Bone",
+    "concept_en": "Breast Bone",
+    "concept_ar": "الترائب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Ear",
+    "concept_ar": "أذن"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Eye",
+    "concept_ar": "عين"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Finger",
+    "concept_ar": "أصابع"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Forehead",
+    "concept_ar": "جبهة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Forelock",
+    "concept_ar": "ناصية"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Heart",
+    "concept_ar": "قلب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Heel",
+    "concept_ar": "كَعب"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Intestine",
+    "concept_ar": "أمعاء"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Lip",
+    "concept_ar": "شفة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Snout",
+    "concept_ar": "خرطوم"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Tongue",
+    "concept_ar": "لسان"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Body Part",
+    "concept_en": "Wing",
+    "concept_ar": "جناح"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Disease",
+    "concept_en": "Leprosy",
+    "concept_ar": "الأبرص"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Bread",
+    "concept_ar": "خبز"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Carrion",
+    "concept_ar": "الميتة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Grain",
+    "concept_ar": "حبة"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Honey",
+    "concept_ar": "عسل"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Meat",
+    "concept_ar": "لحم"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Milk",
+    "concept_ar": "لبن"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Pork",
+    "concept_ar": "لَحم الخنزير"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Salt",
+    "concept_ar": "ملح"
+  },
+  {
+    "path": "Concepts/Living Creation/Organic Object/Food",
+    "concept_en": "Wine",
+    "concept_ar": "خمر"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation",
+    "concept_en": "Beast of the Earth",
+    "concept_ar": "دابة الارض"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Angel",
+    "concept_ar": "الملائكة"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Azrael",
+    "concept_ar": "عزرائيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Harut",
+    "concept_ar": "هاروت"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Jibreel",
+    "concept_ar": "جبريل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Malik",
+    "concept_ar": "مالك"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Marut",
+    "concept_ar": "ماروت"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Angel",
+    "concept_en": "Mikaeel",
+    "concept_ar": "ميكائيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation",
+    "concept_en": "Children of Adam",
+    "concept_ar": "بنى آدم"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Aad",
+    "concept_ar": "عاد"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Ansar",
+    "concept_ar": "أنصار"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Bedouin",
+    "concept_ar": "أعراب"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Children of Israel",
+    "concept_ar": "بنى إسرائيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Companions of the Cave",
+    "concept_ar": "أصحاب الكهف"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Companions of the Elephant",
+    "concept_ar": "أصحاب الفيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Companions of the Pit",
+    "concept_ar": "أصحاب الأخدود"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Companions of the Rass",
+    "concept_ar": "أصحاب الرس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Companions of the Wood",
+    "concept_ar": "أصحاب الأيكة"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Gog and Magog",
+    "concept_ar": "يأجوج ومأجوج"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Madyan",
+    "concept_ar": "مدين"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "People of al-Hijr",
+    "concept_ar": "أصحاب الحجر"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Quraysh",
+    "concept_ar": "قريش"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Romans",
+    "concept_ar": "الروم"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Thamud",
+    "concept_ar": "ثمود"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic People",
+    "concept_en": "Tubba",
+    "concept_ar": "تبع"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Abel",
+    "concept_ar": "هابيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Azar",
+    "concept_ar": "آزر"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Cain",
+    "concept_ar": "قابيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Dhul Kifl",
+    "concept_ar": "ذو الكفل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Dhul Qarnayn",
+    "concept_ar": "ذو القرنين"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Haman",
+    "concept_ar": "هامان"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Imran",
+    "concept_ar": "عمران"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Jalut",
+    "concept_ar": "جالوت"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Luqman",
+    "concept_ar": "لقمان"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Maryam",
+    "concept_ar": "مريم"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Pharaoh",
+    "concept_ar": "فرعون"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Qarun",
+    "concept_ar": "قارون"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Samiri",
+    "concept_ar": "السامرى"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Talut",
+    "concept_ar": "طالوت"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Historic Person",
+    "concept_en": "Uzair",
+    "concept_ar": "عزير"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human",
+    "concept_en": "King",
+    "concept_ar": "ملك"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Elijah",
+    "concept_ar": "إلياس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Hud",
+    "concept_ar": "هود"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Ibrahim",
+    "concept_ar": "إبراهيم"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Ishmael",
+    "concept_ar": "إسماعيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Jesus",
+    "concept_ar": "عيسى"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Lut",
+    "concept_ar": "لوط"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Muhammad",
+    "concept_ar": "محمد"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Musa",
+    "concept_ar": "موسى"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Nuh",
+    "concept_ar": "نوح"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Salih",
+    "concept_ar": "صالح"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Shuayb",
+    "concept_ar": "شعيب"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Messenger",
+    "concept_en": "Yunus",
+    "concept_ar": "يونس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Adam",
+    "concept_ar": "آدم"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Ahmad",
+    "concept_ar": "أحمد"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Ayyub",
+    "concept_ar": "أيوب"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "David",
+    "concept_ar": "داود"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Elijah",
+    "concept_ar": "إلياس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Elisha",
+    "concept_ar": "اليسع"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Harun",
+    "concept_ar": "هارون"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Ibrahim",
+    "concept_ar": "إبراهيم"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Idris",
+    "concept_ar": "إدريس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Isaac",
+    "concept_ar": "إسحاق"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Ishmael",
+    "concept_ar": "إسماعيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Israel",
+    "concept_ar": "إسرائيل"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Jesus",
+    "concept_ar": "عيسى"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Lut",
+    "concept_ar": "لوط"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Messiah",
+    "concept_ar": "المسيح"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Muhammad",
+    "concept_ar": "محمد"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Musa",
+    "concept_ar": "موسى"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Nuh",
+    "concept_ar": "نوح"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Solomon",
+    "concept_ar": "سليمان"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Yahya",
+    "concept_ar": "يحيى"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Yaqub",
+    "concept_ar": "يعقوب"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Yunus",
+    "concept_ar": "يونس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Yusuf",
+    "concept_ar": "يوسف"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Human/Prophet",
+    "concept_en": "Zechariah",
+    "concept_ar": "زكريا"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Jinn",
+    "concept_en": "Jinn",
+    "concept_ar": "الجن"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Jinn",
+    "concept_en": "Iblis",
+    "concept_ar": "إبليس"
+  },
+  {
+    "path": "Concepts/Living Creation/Sentient Creation/Jinn",
+    "concept_en": "Satan",
+    "concept_ar": "الشيطان"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Paradise",
+    "concept_en": "Paradise",
+    "concept_ar": "الجنة"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Paradise",
+    "concept_en": "Firdous",
+    "concept_ar": "الفردوس"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Paradise",
+    "concept_en": "Garden of Eden",
+    "concept_ar": "جنات عدن"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Paradise",
+    "concept_en": "Lote Tree",
+    "concept_ar": "السدرة"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Paradise",
+    "concept_en": "Salsabil",
+    "concept_ar": "سلسبيل"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Hell",
+    "concept_en": "Hell",
+    "concept_ar": "جهنم"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Hell",
+    "concept_en": "Ladha",
+    "concept_ar": "لظى"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Hell",
+    "concept_en": "Saqar",
+    "concept_ar": "سقر"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Hell",
+    "concept_en": "Sijjeen",
+    "concept_ar": "سجين"
+  },
+  {
+    "path": "Concepts/Location/Afterlife Location/Hell",
+    "concept_en": "Zaqqum",
+    "concept_ar": "زقوم"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location",
+    "concept_en": "Desert",
+    "concept_ar": "صحراء"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location",
+    "concept_en": "Horizon",
+    "concept_ar": "أفق"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location",
+    "concept_en": "Qiblah",
+    "concept_ar": "قبلة"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Babylon",
+    "concept_ar": "بابل"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Badr",
+    "concept_ar": "بدر"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Bakkah",
+    "concept_ar": "بكة"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Hunayn",
+    "concept_ar": "حنين"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Iram",
+    "concept_ar": "إرم"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Makkah",
+    "concept_ar": "مكة"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Medinah",
+    "concept_ar": "المدينة المنورة"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/City",
+    "concept_en": "Yathrib",
+    "concept_ar": "يثرب"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Historic Land",
+    "concept_en": "Al-Ahqaf",
+    "concept_ar": "الأحقاف"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Historic Land",
+    "concept_en": "Egypt",
+    "concept_ar": "مصر"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Historic Land",
+    "concept_en": "Sheba",
+    "concept_ar": "سبأ"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Mountain",
+    "concept_en": "Al-Judi",
+    "concept_ar": "الجودي"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Mountain",
+    "concept_en": "Al-Marwah",
+    "concept_ar": "المروة"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Mountain",
+    "concept_en": "Al-Safa",
+    "concept_ar": "الصفا"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Mountain",
+    "concept_en": "Mount Arafat",
+    "concept_ar": "عرفات"
+  },
+  {
+    "path": "Concepts/Location/Geographical Location/Mountain",
+    "concept_en": "Mount Sinai",
+    "concept_ar": "طور سيناء"
+  },
+  {
+    "path": "Concepts/Physical Attribute/Color",
+    "concept_en": "Color",
+    "concept_ar": "لَون"
+  },
+  {
+    "path": "Concepts/Physical Attribute/Color",
+    "concept_en": "Green",
+    "concept_ar": "أخضر"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Clay",
+    "concept_ar": "صلصال"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Coral",
+    "concept_ar": "مرجان"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Dust",
+    "concept_ar": "تراب"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Glass",
+    "concept_ar": "زجاج"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Oil",
+    "concept_ar": "زيت"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Pearl",
+    "concept_ar": "لؤلؤ"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Silk",
+    "concept_ar": "حرير"
+  },
+  {
+    "path": "Concepts/Physical Substance",
+    "concept_en": "Soil",
+    "concept_ar": "ثرى"
+  },
+  {
+    "path": "Concepts/Physical Substance/Metal",
+    "concept_en": "Brass",
+    "concept_ar": "مهل"
+  },
+  {
+    "path": "Concepts/Physical Substance/Metal",
+    "concept_en": "Gold",
+    "concept_ar": "ذهب"
+  },
+  {
+    "path": "Concepts/Physical Substance/Metal",
+    "concept_en": "Iron",
+    "concept_ar": "حديد"
+  },
+  {
+    "path": "Concepts/Physical Substance/Metal",
+    "concept_en": "Silver",
+    "concept_ar": "فضة"
+  },
+  {
+    "path": "Concepts/Physical Substance/Mineral",
+    "concept_en": "Ruby",
+    "concept_ar": "ياقوت"
+  },
+  {
+    "path": "Concepts/Religion",
+    "concept_en": "Christianity",
+    "concept_ar": "النصارى"
+  },
+  {
+    "path": "Concepts/Religion",
+    "concept_en": "Islam",
+    "concept_ar": "الإسلام"
+  },
+  {
+    "path": "Concepts/Religion",
+    "concept_en": "Judaism",
+    "concept_ar": "اليهود"
+  },
+  {
+    "path": "Concepts/Religion",
+    "concept_en": "Magians",
+    "concept_ar": "المجوس"
+  },
+  {
+    "path": "Concepts/Religion",
+    "concept_en": "Sabians",
+    "concept_ar": "الصابئين"
+  },
+  {
+    "path": "Concepts/Weather Phenomena",
+    "concept_en": "Cloud",
+    "concept_ar": "سحاب"
+  },
+  {
+    "path": "Concepts/Weather Phenomena",
+    "concept_en": "Lightning",
+    "concept_ar": "برق"
+  },
+  {
+    "path": "Concepts/Weather Phenomena",
+    "concept_en": "Rain",
+    "concept_ar": "مطر"
+  },
+  {
+    "path": "Concepts/Weather Phenomena",
+    "concept_en": "Thunder",
+    "concept_ar": "رعد"
+  }
+]
